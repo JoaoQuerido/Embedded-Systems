@@ -5,6 +5,9 @@ int main()
     
     while ( counter < 21) {
         ++counter;
+        
+        if ( (counter & 1) != 0) {
+        }
     }
     
     return 0;
