@@ -1,0 +1,13 @@
+C:\Tools\IAR\arm\bin\armproc.dll
+
+ C:\Tools\IAR\arm\bin\armsim2.dll
+
+ "C:\Users\tomas\Desktop\Embedded Systems\Lesson_2\Debug\Exe\project.out"
+
+ --plugin=C:\Tools\IAR\arm\bin\armLibSupportUniversal.dll
+
+ --device_macro=C:\Tools\IAR\arm/config/debugger/TexasInstruments/LM4F.dmac
+
+ 
+
+
